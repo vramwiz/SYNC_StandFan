@@ -49,4 +49,4 @@
 
 ## ライセンス
 
-[GPL-3.0](LICENSE) · [第三者ライセンス表示](THIRD_PARTY_NOTICES.md)
+[GPL-3.0](LICENSE) · [ライセンス表示](COMPONENT_NOTICES.md)
